@@ -1,0 +1,6 @@
+data/raw/*
+!data/raw/.gitkeep
+output/
+.venv/
+__pycache__/
+.DS_Store
