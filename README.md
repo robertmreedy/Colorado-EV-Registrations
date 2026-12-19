@@ -5,6 +5,17 @@ Analyzing Tesla's share of Colorado electric vehicle registrations, and the make
 **Data:** Atlas EV Hub Colorado registration file (source: Colorado Energy Office / Colorado DMV).
 **Headline:** in the December 2026 snapshot, Tesla is roughly 29% of currently registered Colorado EVs (BEV + PHEV). Rerun `current_registrations.py` for exact figures.
 
+## Charts
+
+### Tesla share of registered EVs over time
+![Tesla share of Colorado EV registrations by DMV snapshot](images/tesla_stock_share.png)
+
+### Make share trend by snapshot
+![Make share of Colorado EV registrations by DMV snapshot](images/make_share_trend.png)
+
+### Current registrations (latest snapshot)
+![Registered EVs by make and Tesla share by model year](images/current_registrations.png)
+
 ## What the data is
 
 The raw file contains many **DMV snapshots**. Each snapshot is a full list of vehicles registered in Colorado as of one date, so a vehicle that stays registered appears once per snapshot. Consequences:
