@@ -42,6 +42,12 @@ python3 src/current_registrations.py data/processed/co-ev-stock-by-snapshot.csv
 ```
 Writes the make ranking, Tesla share by model year, and a two-panel chart to `output/`.
 
+**2c. Make share trend** (every make, every snapshot):
+```
+python3 src/make_share_trend.py data/processed/co-ev-stock-by-snapshot.csv --makes tesla nissan chevrolet ford --stacked
+```
+Writes wide and long CSVs plus `make_share_trend.png` (and `make_share_stacked.png` with `--stacked`). Without `--makes` it charts the top 8 makes in the latest snapshot.
+
 Common options: `--drivetrain BEV` (default `BEV PHEV`), `--light-duty`, `--out <folder>`. `current_registrations.py` also takes `--snapshot-id`, `--top`, `--min-year`.
 
 ## Scripts
@@ -51,6 +57,7 @@ Common options: `--drivetrain BEV` (default `BEV PHEV`), `--light-duty`, `--out 
 | `src/aggregate_stock.py` | Raw CSV to small all-snapshot aggregate |
 | `src/tesla_stock_share.py` | Tesla share by snapshot (time series) |
 | `src/current_registrations.py` | Latest-snapshot makes and Tesla share by model year |
+| `src/make_share_trend.py` | Share of registered EVs by make at every snapshot (trend chart + wide/long CSVs) |
 | `src/aggregate.py`, `src/tesla_share.py` | Earlier latest-snapshot-by-registration-month view; kept for reference, not a valid history (see "What the data is") |
 
 ## Caveats
