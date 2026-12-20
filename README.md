@@ -7,9 +7,6 @@ Analyzing Tesla's share of Colorado electric vehicle registrations, and the make
 
 ## Charts
 
-### Tesla share of registered EVs over time
-![Tesla share of Colorado EV registrations by DMV snapshot](images/tesla_stock_share.png)
-
 ### Make share trend by snapshot
 ![Make share of Colorado EV registrations by DMV snapshot](images/make_share_trend.png)
 
